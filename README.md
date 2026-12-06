@@ -21,5 +21,7 @@ $\color{#FFE0D7}\textsf{⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀meine Liebe. ♡”}$
 <p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/3f8f3f371acb90870a688730d333690d98ad8617/tumblr_4cbba6bea11e2c94f70af4eac8e462b9_a857e132_75.gif" width="900"/> 
 
 
-<p align="left"> <a href="link">
-  <img src="imagen" width="400">
+<p align="left"> <a href="https://github.com/antihoneyy">
+  <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/9dd308958dd445fd07da4c5cf884ba251007812e/250%20sin%20t%C3%ADtulo_20261206091800.png" width="400">
+
+<p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/b741e11060a1a09b15a8c184ef2c25de24bf6a61/251%20sin%20t%C3%ADtulo_20261206100031.png" width="900"/> 
