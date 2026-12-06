@@ -20,9 +20,10 @@ $\color{#FFE0D7}\textsf{⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀meine Liebe. ♡”}$
 
 <p align="center">
   <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/1947c17a99d810e63a9c0b128fd1c667c02c5b30/tumblr_8367d2f7a696f394c1cd2e71d9b8084c_ae8e0796_75%20(1).gif" width="120">
-  <img src="image" width="120">
+  <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/bc117cdb6c1967377dd33c16757bfd7fb2b73c5b/tumblr_4cbba6bea11e2c94f70af4eac8e462b9_a857e132_75.gif" width="120">
 </p>
 
+<p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/32ff3f4ed51f0734894dc88b56a96b5d2fcdfbbe/252%20sin%20t%C3%ADtulo_20261206101045.png" width="900"/> 
 
 <p align="left"> <a href="https://github.com/antihoneyy">
   <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/9dd308958dd445fd07da4c5cf884ba251007812e/250%20sin%20t%C3%ADtulo_20261206091800.png" width="400">
