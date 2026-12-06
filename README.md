@@ -6,11 +6,11 @@
 
 <p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/32ff3f4ed51f0734894dc88b56a96b5d2fcdfbbe/252%20sin%20t%C3%ADtulo_20261206101045.png" width="900"/> 
 
-$\color{#FFE0D7}\textsf{⠀⠀⠀“Zusammen bis ans Ende,}$
+$\color{#FFE0D7}\textsf{⠀⠀⠀⠀⠀⠀“Zusammen bis ans Ende,}$
 
 $\color{#FFE0D7}\textsf{⠀⠀⠀mein Herz wird immer dir gehören,}$
 
-$\color{#FFE0D7}\textsf{⠀⠀⠀⠀meine Liebe. ♡”}$
+$\color{#FFE0D7}\textsf{⠀⠀⠀⠀⠀⠀⠀meine Liebe. ♡”}$
 
 <p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/32ff3f4ed51f0734894dc88b56a96b5d2fcdfbbe/252%20sin%20t%C3%ADtulo_20261206101045.png" width="900"/> 
 
