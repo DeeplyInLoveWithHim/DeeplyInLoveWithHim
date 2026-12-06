@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/fc3531a02425fb125e515e83752ff6e790791da2/251%20sin%20t%C3%ADtulo_20261206095734.png" width="900"/> 
+<p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/b741e11060a1a09b15a8c184ef2c25de24bf6a61/251%20sin%20t%C3%ADtulo_20261206100031.png" width="900"/> 
 
 
 <p align="center"> <a href="https://github.com/g4mbitt">
