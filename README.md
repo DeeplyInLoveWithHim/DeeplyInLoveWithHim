@@ -18,7 +18,7 @@ $\color{#FFE0D7}\textsf{⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀meine Liebe. ♡”}$
   <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/1f46769c9ac2bdb6dc5d07ad3d333373f3014ca7/250%20sin%20t%C3%ADtulo_20261206091404.png" width="400">
 
 
-<p align="center"> <img src="imagen" width="900"/> 
+<p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/3f8f3f371acb90870a688730d333690d98ad8617/tumblr_4cbba6bea11e2c94f70af4eac8e462b9_a857e132_75.gif" width="900"/> 
 
 
 <p align="left"> <a href="link">
