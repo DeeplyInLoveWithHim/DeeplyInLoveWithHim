@@ -1,7 +1,7 @@
 <p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/b978de80857802365b4ed875b0bd8dbc40c2f5fa/tumblr_959beaa59cf612a4881a2fad110a70b7_54eb44e5_1280.png" width="900"/> 
 
 
-<p align="center"> <img src="[imagen](https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/d8a85d4c51dda4ac38c13686ddba525362f4ba01/250%20sin%20t%C3%ADtulo_20261206090444.png)" width="300"/> 
+<p align="center"> <img src="https://github.com/DeeplyInLoveWithHim/DeeplyInLoveWithHim/blob/07e503a5ab87e9bf4432792d252e33c44e2279f1/250%20sin%20t%C3%ADtulo_20261206090444.png" width="300"/> 
 
 
 <p align="center"> <a href="link">
